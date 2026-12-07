@@ -51,13 +51,13 @@ El RUT puede ir con o sin puntos. La cartera se toma de `carteras_E3.csv`, así 
 ## Estructura
 
 ```
-herramienta_E3.R      # el comando: lee el RUT, arma cartera.csv y ejecuta las tres piezas
-codigo/desafio4.R     # lector de datos crudos (reglas del D4) + VaR, ES y backtest
-codigo/desafio5.R     # curva NSS, put, collar y bonos
-codigo/desafio6.R     # tasa libre de riesgo, Newey–West, GARCH y QLIKE
+herramienta_E3.R   # el comando: lee el RUT, arma cartera.csv y ejecuta las tres piezas
+desafio4.R         # lector de datos crudos (reglas del D4) + VaR, ES y backtest
+desafio5.R         # curva NSS, put, collar y bonos
+desafio6.R         # tasa libre de riesgo, Newey–West, GARCH y QLIKE
 ```
 
-Las tres piezas son mis entregas de los desafíos 4, 5 y 6, sin cambios en los cálculos. `herramienta_E3.R` las ejecuta en una carpeta temporal con la cartera del RUT y junta las 30 métricas.
+Los tres `desafio*.R` deben estar en la misma carpeta que `herramienta_E3.R` (también funciona si están en una subcarpeta `codigo/`). Las tres piezas son mis entregas de los desafíos 4, 5 y 6, sin cambios en los cálculos. `herramienta_E3.R` las ejecuta en una carpeta temporal con la cartera del RUT y junta las 30 métricas.
 
 ## Cómo la verifiqué
 

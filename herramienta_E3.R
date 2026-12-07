@@ -18,7 +18,7 @@ salida <- normalizePath(salida, mustWork = TRUE)
 # Carpeta del propio script (para encontrar codigo/ sin rutas fijas)
 arg_file <- grep("^--file=", commandArgs(FALSE), value = TRUE)
 raiz <- if (length(arg_file)) dirname(normalizePath(sub("^--file=", "", arg_file[1]))) else getwd()
-cod  <- file.path(raiz, "codigo")
+cod  <- if (file.exists(file.path(raiz, "desafio4.R"))) raiz else file.path(raiz, "codigo")   # desafio*.R junto al script o en codigo/
 rscript <- file.path(R.home("bin"), "Rscript")
 
 # ---- 1. Cartera del RUT -------------------------------------------------------
